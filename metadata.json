@@ -1,0 +1,6 @@
+{
+  "name": "Sample Studio",
+  "description": "Generic placeholder web application featuring interactive appointment reservation, studio story, reviews, and contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
